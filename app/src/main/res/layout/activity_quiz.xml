@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="32dp"
+    android:background="@color/quiz_blue_background"
+    tools:context=".QuizActivity">
+
+    <TextView
+        android:id="@+id/tvTituloQuiz"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Cuestionario de..."
+        android:textColor="@color/white"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="24dp"/>
+
+    <TextView
+        android:id="@+id/tvPregunta"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="P1. Cargando pregunta..."
+        android:textColor="@color/white"
+        android:textSize="20sp"
+        android:layout_marginBottom="16dp"/>
+
+    <LinearLayout
+        android:id="@+id/layoutCheckBoxes"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:visibility="gone" tools:visibility="visible"> <CheckBox
+        android:id="@+id/cbOpcion1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Opción 1"
+        android:textColor="@color/white" />
+
+        <CheckBox
+            android:id="@+id/cbOpcion2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Opción 2"
+            android:textColor="@color/white" />
+
+        <CheckBox
+            android:id="@+id/cbOpcion3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Opción 3"
+            android:textColor="@color/white" />
+
+        <CheckBox
+            android:id="@+id/cbOpcion4"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Opción 4"
+            android:textColor="@color/white" />
+    </LinearLayout>
+
+    <RadioGroup
+        android:id="@+id/layoutRadioButtons"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:visibility="gone" tools:visibility="visible">
+
+        <RadioButton
+            android:id="@+id/rbOpcion1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Opción 1"
+            android:textColor="@color/white" />
+
+        <RadioButton
+            android:id="@+id/rbOpcion2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Opción 2"
+            android:textColor="@color/white" />
+
+        <RadioButton
+            android:id="@+id/rbOpcion3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Opción 3"
+            android:textColor="@color/white" />
+    </RadioGroup>
+
+    <Spinner
+        android:id="@+id/layoutSpinner"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="48dp"
+        android:background="@drawable/edittext_white_rounded"
+        android:visibility="gone" tools:visibility="visible"/>
+
+    <Button
+        android:id="@+id/btnSiguiente"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Siguiente"
+        android:textColor="@color/black"
+        android:background="@drawable/button_yellow_rounded"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="32dp"/>
+
+</LinearLayout>

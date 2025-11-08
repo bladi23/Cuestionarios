@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:padding="32dp"
+
+    android:background="@color/quiz_blue_background"
+    tools:context=".ResultadoActivity">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Resultados Finales"
+        android:textColor="@color/white"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="32dp"/>
+
+    <TextView
+        android:id="@+id/tvNombreFinal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Nombre: Bladimir"
+        android:textColor="@color/white"
+        android:textSize="20sp"
+        android:layout_marginBottom="16dp"/>
+
+    <TextView
+        android:id="@+id/tvResultadoMates"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Matemáticas: 0/3"
+        android:textColor="@color/white"
+        android:textSize="20sp"
+        android:layout_marginBottom="16dp"/>
+
+    <TextView
+        android:id="@+id/tvResultadoIngles"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Ingles: 0/3"
+        android:textColor="@color/white"
+        android:textSize="20sp"
+        android:layout_marginBottom="16dp"/>
+
+    <TextView
+        android:id="@+id/tvResultadoInformatica"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Informática: 0/3"
+        android:textColor="@color/white"
+        android:textSize="20sp"
+        android:layout_marginBottom="16dp"/>
+
+    <TextView
+        android:id="@+id/tvResultadoHistoria"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Historia del Ecuador: 0/3"
+        android:textColor="@color/white"
+        android:textSize="20sp"
+        android:layout_marginBottom="16dp"/>
+
+    <TextView
+        android:id="@+id/tvResultadoMoviles"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Dispositivos Móviles: 0/3"
+        android:textColor="@color/white"
+        android:textSize="20sp"
+        android:layout_marginBottom="32dp"/>
+
+    <TextView
+        android:id="@+id/tvCalificacionFinal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Calificación Final: 0.0/10"
+        android:textColor="@color/white"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="32dp"/>
+
+    <Button
+        android:id="@+id/btnVolverMenu"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Menu"
+        android:textColor="@color/black"
+        android:paddingStart="40dp"
+        android:paddingEnd="40dp"
+        android:background="@drawable/button_yellow_rounded"/>
+
+</LinearLayout>

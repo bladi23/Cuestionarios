@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:padding="32dp"
+
+    android:background="@color/quiz_blue_background"
+    tools:context=".MenuActivity">
+
+    <TextView
+        android:id="@+id/tvNombreBienvenida"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Bienvenido, Jugador"
+        android:textColor="@color/white"
+        android:textSize="20sp"
+        android:layout_marginBottom="32dp"/>
+
+    <Button
+        android:id="@+id/btnMatematicas"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Matemáticas"
+        android:textColor="@color/black"
+        android:background="@drawable/button_yellow_rounded"
+        android:layout_marginBottom="16dp"/>
+
+    <Button
+        android:id="@+id/btnIngles"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Ingles"
+        android:textColor="@color/black"
+        android:background="@drawable/button_yellow_rounded"
+        android:layout_marginBottom="16dp"/>
+
+    <Button
+        android:id="@+id/btnInformatica"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Informatica"
+        android:textColor="@color/black"
+        android:background="@drawable/button_yellow_rounded"
+        android:layout_marginBottom="16dp"/>
+    <Button
+        android:id="@+id/btnHistoriaEc"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Historia del Ecuador"
+        android:textColor="@color/black"
+        android:background="@drawable/button_yellow_rounded"
+        android:layout_marginBottom="16dp"/>
+
+    <Button
+        android:id="@+id/btnMovil"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Dispositivos Moviles"
+        android:textColor="@color/black"
+        android:background="@drawable/button_yellow_rounded"
+        android:layout_marginBottom="16dp"/>
+
+    <Button
+        android:id="@+id/btnResultadosFinales"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Resultados Finales"
+        android:textColor="@color/black"
+        android:background="@drawable/button_yellow_rounded"
+        android:layout_marginTop="32dp"/>
+
+    <Button
+        android:id="@+id/btnNuevoIntento"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Nuevo Intento"
+        android:textColor="@color/black"
+        android:background="@drawable/button_yellow_rounded"
+        android:layout_marginTop="16dp"/>
+
+</LinearLayout>
